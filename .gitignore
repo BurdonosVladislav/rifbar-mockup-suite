@@ -1,0 +1,9 @@
+# Release binaries are attached to GitHub Releases (kept locally in releases/ without bloating Git history)
+releases/
+
+# Python / OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.tmp
